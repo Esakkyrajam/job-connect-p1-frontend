@@ -1,36 +1,34 @@
-
----
-
-## 📌 Frontend 
-
-```markdown
 # JobConnect Frontend
 
 JobConnect Frontend is built using **React (Vite + Tailwind)**.  
-It provides an interactive UI for job seekers and employers to access the JobConnect platform.
+It provides an interactive UI for job seekers and employers to connect through the JobConnect platform.
 
 ---
 
 ## 🚀 Features
-- **Authentication (JWT-based)**
-  - Login/Signup with role (`JOB SEEKER` or `EMPLOYER`)
-- **Job Seeker Features**
-  - Browse jobs
-  - Search/filter by location or keyword
-  - Apply for jobs
-- **Employer Features**
-  - Post, edit, delete jobs
-  - Review applicants
+- **User Authentication**
+  - Login/Signup with role selection: `JOB SEEKER` or `EMPLOYER`
+  - JWT authentication with token storage
+- **Job Seeker**
+  - Browse all jobs
+  - Search and filter jobs (by location, keyword, etc.)
+  - View job details and apply
+- **Employer**
+  - Post new jobs with title, description, location, salary, deadline
+  - Edit or delete job postings
+  - Review applications submitted by job seekers
 - **Notifications**
-  - Display updates (integrated with backend Twilio SMS service)
+  - Shows updates triggered from backend (e.g., SMS sent via Twilio)
 
 ---
 
 ## 🛠 Tech Stack
-- **Framework:** React (Vite)
+- **Frontend Framework:** React (Vite)
 - **UI Styling:** Tailwind CSS
 - **API Calls:** Axios
-- **Deployment:**  Netlify
+- **Deployment:** Vercel / Netlify
+
+---
 
 ## 🎥 Walkthrough Video
 
